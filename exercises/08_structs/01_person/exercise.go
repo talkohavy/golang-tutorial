@@ -17,12 +17,15 @@ package person
 
 // Step 2: NewPerson
 //
-// Write a constructor NewPerson(first, last string, age int) that builds a
-// Person from its arguments.
+// Write a constructor function for Person that accepts 3 arguments:
+// - first
+// - last string
+// - age int
+// and builds & returns a Person from them.
 //
 // Should it return a Person or a *Person? Your call: the test accepts both.
-// Decide which one fits a small piece of data like this before you peek at
-// the solution.
+// Decide which one fits best for a small piece of data like this,
+// tht has no methods, before you peek at the solution.
 //
 // Test: TestNewPerson
 

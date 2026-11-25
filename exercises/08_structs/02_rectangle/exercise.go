@@ -16,14 +16,17 @@ package rectangle
 
 // Step 2: Area
 //
-// Give Rectangle a method Area() float64. A 3 by 4 rectangle has an area of 12.
+// Give Rectangle a method Area() float64.
+//
+// Example: A 3 by 4 rectangle should return an area of 12.
 //
 // Test: TestArea
 
 // Step 3: Perimeter
 //
-// Give Rectangle a method Perimeter() float64. A 3 by 4 rectangle has a
-// perimeter of 14.
+// Give Rectangle a method Perimeter() float64.
+//
+// Example: A 3 by 4 rectangle should return a perimeter of 14.
 //
 // Test: TestPerimeter
 
