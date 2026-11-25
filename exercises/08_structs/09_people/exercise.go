@@ -18,16 +18,14 @@ package people
 
 // Step 2: the People type
 //
-// Methods aren't only for structs: any type you declare can have them.
 // Declare a type People whose underlying type is a slice of Person.
 //
 // Test: TestPeopleType
 
 // Step 3: Oldest
 //
-// Give People a method Oldest() (Person, bool) that returns the oldest person
-// and true. If two people share the highest age, return the first of them. If
-// there's nobody, return a zero Person and false.
+// Give People a method Oldest() that returns the oldest person
+// and true. If there's nobody, return a zero Person and false.
 //
 // Test: TestOldest
 

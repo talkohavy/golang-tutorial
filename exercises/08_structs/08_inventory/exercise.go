@@ -10,8 +10,9 @@ package inventory
 
 // Step 1: the Inventory type
 //
-// Declare a struct type Inventory that tracks a quantity (an int) per item
-// name (a string). Store them in an unexported map field.
+// Declare a struct type Inventory that tracks a map of
+// quantity (an int) per item name (a string).
+// Store them in an unexported map field.
 //
 // Test: TestInventoryType
 
@@ -28,15 +29,15 @@ package inventory
 
 // Step 3: Count
 //
-// Give Inventory a method Count(item string) int that returns the quantity of
-// an item, or 0 for an item it has never seen.
+// Give Inventory a method Count() that accepts an item's name,
+// and returns the quantity of it. If item doesn't exist, return 0.
 //
 // Test: TestCount
 
 // Step 4: Add
 //
-// Give Inventory a method Add(item string, qty int) that increases the
-// quantity of an item by qty.
+// Give Inventory a method Add that accepts an item's name,
+// and a quantity to increase by.
 //
 // Test: TestAdd
 
@@ -49,9 +50,10 @@ package inventory
 
 // Step 6: Remove
 //
-// Give Inventory a method Remove(item string, qty int) bool that decreases the
-// quantity of an item by qty and returns true. If there isn't enough stock, it
-// changes nothing and returns false. An item whose quantity reaches 0 is no
-// longer in stock, so Items stops counting it.
+// Give Inventory a method Remove() that accepts an item name and a qty
+// to decreases from it.
+// If there isn't enough in stock, the function changes nothing and returns false.
+// Upon successful removal return true.
+// An item whose quantity reaches 0 is no should no longer exist in stock.
 //
 // Test: TestRemove

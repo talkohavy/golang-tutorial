@@ -12,10 +12,7 @@ package counter
 //
 // Declare a struct type Counter that holds a count (an int). Code in other
 // packages must not be able to change the count directly, only through the
-// methods below, so the field must be unexported.
-//
-// There's no constructor: the zero value (var c Counter) is a counter at 0,
-// ready to use.
+// methods below.
 //
 // Test: TestCounterType
 

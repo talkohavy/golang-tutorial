@@ -18,13 +18,13 @@ package bankaccount
 
 // Step 2: NewBankAccount
 //
-// Write a constructor NewBankAccount(owner string, initial float64) that
-// creates an account for owner, with initial as its balance.
+// Write a constructor that accepts `owner` (string) & `initial` (float64),
+// Create an account for that owner, with initial as its balance.
 //
-// Should it return a BankAccount or a *BankAccount? The test accepts both.
-// Unlike a Person, an account gets modified by its methods, and everyone
-// holding "Alice's account" should see the same balance. What does that
-// suggest?
+// Should it return a BankAccount or a *BankAccount?
+// The test accepts both, however... an account gets modified by its methods,
+// and everyone holding "Alice's account" should see the same balance.
+// What does that suggest?
 //
 // Test: TestNewBankAccount
 
@@ -51,8 +51,8 @@ package bankaccount
 
 // Step 6: Withdraw
 //
-// Give BankAccount a method Withdraw(amount float64) bool that removes amount
-// from the balance and returns true. If amount isn't positive, or the balance
+// Give BankAccount a Withdraw method that accepts an amount to withdraw,
+// removes it from the balance, and returns true. If amount isn't positive, or the balance
 // is too low, it changes nothing and returns false.
 //
 // Test: TestWithdraw

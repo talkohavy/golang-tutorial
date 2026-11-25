@@ -17,9 +17,10 @@ package point
 
 // Step 2: DistanceTo
 //
-// Give Point a method DistanceTo(q Point) float64 that returns the straight-
-// line (euclidean) distance between the point and q. From (0, 0) to (3, 4),
-// the distance is 5.
+// Give Point a method DistanceTo(q Point) float64 that returns the
+// distance between it and q.
+//
+// Example: From (0, 0) to (3, 4), the distance is 5.
 //
 // Hint: the math package can do the square root, or even the whole thing.
 //

@@ -32,11 +32,10 @@ package rectangle
 
 // Step 4: Scale
 //
-// Give Rectangle a method Scale(factor float64) that multiplies both
-// dimensions by factor. It modifies the rectangle it's called on and returns
-// nothing: after r.Scale(2), r itself is twice as wide and twice as tall.
+// Give Rectangle a method Scale(factor float64) that multiplies both dimensions by factor.
 //
-// Think about which kind of receiver makes that possible. Once the test
-// passes, switch to the other kind and watch it fail.
+// It should modify the rectangle it's called on.
+//
+// Example: calling r.Scale(2) would make r itself twice as wide and twice as tall.
 //
 // Test: TestScale

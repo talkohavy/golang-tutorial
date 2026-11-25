@@ -31,19 +31,12 @@ package embedding
 
 // Step 4: NewDog
 //
-// Write a constructor NewDog(name, breed string) for a Dog whose Sound is
-// always "Woof". As with NewPerson, returning a Dog or a *Dog is your call.
+// Write a constructor function for Dog that accepts a name & a breed.
+// For a Dog, the Sound is always "Woof".
+// As with NewPerson, returning a Dog or a *Dog is your call.
 //
 // Watch out: go.mod says go 1.26, and before Go 1.27 a struct literal can't
 // name a promoted field, so Dog{Name: name} won't compile. Set the embedded
 // struct through its type name instead.
 //
 // Test: TestNewDog
-
-// Step 5: a Dog speaks
-//
-// NewDog("Rex", "Beagle").Speak() should return "Rex says Woof". Don't write
-// any new code until you've run the test, and make sure you can explain why it
-// already passes.
-//
-// Test: TestDogSpeaks

@@ -23,7 +23,7 @@ func (s *IntStack) IsEmpty() bool {
 }
 
 func (s *IntStack) Peek() (int, bool) {
-	if len(s.items) == 0 {
+	if s.IsEmpty() {
 		return 0, false
 	}
 	return s.items[len(s.items)-1], true
