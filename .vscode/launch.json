@@ -44,7 +44,7 @@
       "program": "${workspaceFolder}/exercises/07_maps"
     },
     {
-      "name": "Exercise 08 structs (folder of the open file)",
+      "name": "Exercise 08 structs",
       "type": "go",
       "request": "launch",
       "mode": "test",
