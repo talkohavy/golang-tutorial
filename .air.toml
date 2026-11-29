@@ -26,7 +26,8 @@ tmp_dir = "dist"
   poll = false
   poll_interval = 0
   post_cmd = []
-  pre_cmd = []
+  # Clear the terminal before each build: cursor to top-left (\033[H), erase screen (\033[2J), erase scrollback (\033[3J)
+  pre_cmd = ["printf '\\033[H\\033[2J\\033[3J'"]
   rerun = false
   rerun_delay = 500
   send_interrupt = false
@@ -55,5 +56,5 @@ tmp_dir = "dist"
   proxy_port = 0
 
 [screen]
-  clear_on_rebuild = true
-  keep_scroll = false
+  clear_on_rebuild = false
+  keep_scroll = true
