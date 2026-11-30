@@ -1,7 +1,5 @@
 //go:build solutions
 
-// SPOILER ALERT: reference solutions. Try the exercises first!
-
 package pointers
 
 type User struct {
@@ -37,6 +35,8 @@ func Birthday(u *User) {
 	u.Age++
 }
 
+// Gotcha: in `for _, u := range users`, u is a COPY of the element.
+// Modifying u changes nothing. Use the index instead.
 func BirthdayAll(users []User) {
 	for i := range users {
 		users[i].Age++
