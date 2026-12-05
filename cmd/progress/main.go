@@ -5,8 +5,8 @@
 //	go run ./cmd/progress 03_loops     # exercise-by-exercise detail for one topic
 //	go run ./cmd/progress -solutions   # run against the reference solutions
 //
-// A topic is either a single package (exercises/03_loops) or a folder of
-// exercise packages (exercises/08_structs/01_person, ...).
+// A topic is either a single package (src/exercises/03_loops) or a folder of
+// exercise packages (src/exercises/08_structs/01_person, ...).
 package main
 
 import (
@@ -26,7 +26,7 @@ import (
 	"strings"
 )
 
-const exercisesDir = "exercises"
+const exercisesDir = "src/exercises"
 
 // testRef identifies a top-level test. pkg is the exercise folder inside the
 // topic, or "" when the topic is a single package.
@@ -254,10 +254,10 @@ func runTests(topics []*topic, solutions bool) error {
 	return nil
 }
 
-// locate splits an import path such as "mod/exercises/08_structs/01_person"
+// locate splits an import path such as "mod/src/exercises/08_structs/01_person"
 // into its topic ("08_structs") and exercise package ("01_person", or "" for a
 // single-package topic). Build output import paths can carry a suffix, like
-// "mod/exercises/01_basics [mod/exercises/01_basics.test]".
+// "mod/src/exercises/01_basics [mod/src/exercises/01_basics.test]".
 func locate(importPath string) (topic, pkg string) {
 	importPath = strings.Fields(importPath + " ")[0]
 	_, rest, ok := strings.Cut(importPath, "/"+exercisesDir+"/")

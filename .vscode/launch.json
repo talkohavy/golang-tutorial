@@ -6,42 +6,42 @@
       "type": "go",
       "request": "launch",
       "mode": "debug",
-      "program": "${workspaceFolder}/notes"
+      "program": "${workspaceFolder}/src/notes"
     },
     {
       "name": "Exercise 03 Loops",
       "type": "go",
       "request": "launch",
       "mode": "test",
-      "program": "${workspaceFolder}/exercises/03_loops"
+      "program": "${workspaceFolder}/src/exercises/03_loops"
     },
     {
       "name": "Exercise 04 functions",
       "type": "go",
       "request": "launch",
       "mode": "test",
-      "program": "${workspaceFolder}/exercises/04_functions"
+      "program": "${workspaceFolder}/src/exercises/04_functions"
     },
     {
       "name": "Exercise 05 strings",
       "type": "go",
       "request": "launch",
       "mode": "test",
-      "program": "${workspaceFolder}/exercises/05_strings"
+      "program": "${workspaceFolder}/src/exercises/05_strings"
     },
     {
       "name": "Exercise 06 slices",
       "type": "go",
       "request": "launch",
       "mode": "test",
-      "program": "${workspaceFolder}/exercises/06_slices"
+      "program": "${workspaceFolder}/src/exercises/06_slices"
     },
     {
       "name": "Exercise 07 maps",
       "type": "go",
       "request": "launch",
       "mode": "test",
-      "program": "${workspaceFolder}/exercises/07_maps"
+      "program": "${workspaceFolder}/src/exercises/07_maps"
     },
     {
       "name": "Exercise 08 structs",
@@ -55,7 +55,7 @@
       "type": "go",
       "request": "launch",
       "mode": "test",
-      "program": "${workspaceFolder}/exercises/09_pointers"
+      "program": "${workspaceFolder}/src/exercises/09_pointers"
     }
   ]
 }
